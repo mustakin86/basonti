@@ -47,6 +47,11 @@ const routes = [
         component: () => import('../pages/admin/Categories/CategoryList.vue'),
       },
       {
+        path: 'subcategories',
+        name: 'sub-categories',
+        component: () => import('../pages/admin/Categories/SubCategoryList.vue'),
+      },
+      {
         path: 'sliders',
         name: 'slider-list',
         component: () => import('../pages/admin/Sliders/SlideList.vue'),

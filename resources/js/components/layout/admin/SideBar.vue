@@ -52,6 +52,11 @@
 					<li>
 						<router-link :to="{ name: 'category-list' }"><i class="bx bx-right-arrow-alt"></i>Category List</router-link>
 					</li>
+						<li>
+						<router-link :to="{ name: 'sub-categories' }"">
+							<i class="bx bx-right-arrow-alt"></i>Sub-Category
+						</router-link>
+					</li>
 				</ul>
 			</li>
 
